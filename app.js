@@ -4,7 +4,7 @@ const input = $("commandInput");
 let recognition = null;
 let listening = false;
 let waitingForCommand = false;
-const WAKE = "hey melithius";
+const WAKE = "wake up king";
 const store = {
   load(){try{return JSON.parse(localStorage.getItem("melithius-chat")||"[]");}catch(e){return [];}},
   save(v){try{localStorage.setItem("melithius-chat",JSON.stringify(v));}catch(e){}}
