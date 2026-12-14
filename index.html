@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Melithius AI personal voice assistant">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Melithius AI</title>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">M</div>
+      <div><div class="brand">MELITHIUS <span>AI</span></div><div class="subbrand">PERSONAL INTELLIGENCE SYSTEM</div></div>
+      <div class="online-pill"><i></i><span id="networkState">CHECKING</span></div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">YOUR PERSONAL ASSISTANT</div>
+      <h1>At your command.</h1>
+      <p class="muted">A private workspace for voice assistance and authorised security work.</p>
+      <div class="orb-wrap">
+        <div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div>
+        <button class="orb" id="micButton" aria-label="Start voice listening">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v4m-4 0h8"></path></svg>
+        </button>
+      </div>
+      <div class="voice-state" id="voiceState">VOICE SYSTEM STANDBY</div>
+      <div class="wake-label">WAKE PHRASE <strong>“Hey Melithius”</strong></div>
+      <p class="hint" id="voiceHint">Tap the microphone and allow microphone access to try voice recognition.</p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading"><div><span class="eyebrow">CONVERSATION</span><h2>Command centre</h2></div><button class="text-button" id="clearButton">CLEAR</button></div>
+      <div id="chat" class="chat" aria-live="polite">
+        <div class="message assistant"><span class="avatar">M</span><div><b>Melithius AI</b><p>System initialized. Say “Hey Melithius” after starting the microphone, or type “help” below to see commands.</p></div></div>
+      </div>
+      <form id="commandForm" class="command-form">
+        <input id="commandInput" type="text" autocomplete="off" placeholder="Type a command..." aria-label="Type a command">
+        <button type="submit" aria-label="Send command">➤</button>
+      </form>
+    </section>
+
+    <section class="grid">
+      <article class="feature-card"><div class="feature-icon">⌁</div><div class="card-tag">01 / VOICE</div><h3>Voice control</h3><p>Wake phrase prototype. Speaker verification comes in Stage 2.</p><span class="status">FOUNDATION READY</span></article>
+      <article class="feature-card"><div class="feature-icon">⛨</div><div class="card-tag">02 / DEFENCE</div><h3>Cybersecurity</h3><p>Prepare authorised website, device and configuration checks.</p><span class="status">COMING NEXT</span></article>
+      <article class="feature-card"><div class="feature-icon">⌘</div><div class="card-tag">03 / TESTING</div><h3>Security testing</h3><p>Plan controlled assessments on systems you own or have permission to test.</p><span class="status">COMING NEXT</span></article>
+      <article class="feature-card"><div class="feature-icon">◈</div><div class="card-tag">04 / PRIVACY</div><h3>Local workspace</h3><p>Conversation history is saved in this browser on this phone.</p><span class="status">LOCAL STORAGE</span></article>
+    </section>
+    <footer> MELITHIUS AI <span>•</span> STAGE 1 BUILD <span>•</span> YOUR DEVICE, YOUR CONTROL</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
